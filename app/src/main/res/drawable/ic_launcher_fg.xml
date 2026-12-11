@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer sound rings -->
+    <path
+        android:pathData="M54,20 A34,34 0 1,1 54,88 A34,34 0 1,1 54,20 Z"
+        android:strokeWidth="3"
+        android:strokeColor="#FBBF24"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M54,30 A24,24 0 1,1 54,78 A24,24 0 1,1 54,30 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#34D399"
+        android:fillColor="#00000000" />
+    <!-- Phone body -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M45,38 L63,38 C65,38 66,39 66,41 L66,67 C66,69 65,70 63,70 L45,70 C43,70 42,69 42,67 L42,41 C42,39 43,38 45,38 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M45,42 L63,42 L63,64 L45,64 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M51,53 L54,48 L57,53 L54,58 Z" />
+</vector>
